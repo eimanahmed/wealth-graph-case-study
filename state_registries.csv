@@ -1,0 +1,7 @@
+state,url,name,jurisdiction,type,person
+NY,https://data.ny.gov/resource/n9v6-gdp6,current_entity_name,jurisdiction,entity_type,chairman_name
+TX,https://data.texas.gov/resource/9cir-efmm,taxpayer_name,,,
+CO,https://data.colorado.gov/resource/4ykn-tg5h,entityname,jurisdictonofformation,entitytype,
+PA,https://data.pa.gov/resource/xvd7-5r2c,business_name,,typeofbusinessregistration,last_name
+CT,https://data.ct.gov/resource/n7gp-d28j,name,state_or_territory_formation,business_type,
+OR,https://data.oregon.gov/resource/tckn-sxa6,business_name,jurisdiction,entity_type,last_name
