@@ -74,9 +74,11 @@ def download(url, columns, file_path):
         params = {"$select": ",".join(columns), "$limit": 100_000_000}
         with rq.get(url, params = params, stream = True, timeout = (10, 3600)) as response:
             response.raise_for_status() 
-            with open(file_path, "wb") as file:
+            temporary_path = file_path.with_suffix(".part")
+            with open(temporary_path, "wb") as file:
                 for chunk in response.iter_content(1_000_000):
                     file.write(chunk) #using chunks so memory has more space while download occurs
+            temporary_path.rename(file_path)          #only a complete download gets the real name
 
 def check_state_registry(companies, people, each_state, fields):
     '''This function checks states registries to return match companies and people'''
